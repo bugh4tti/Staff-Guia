@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía | MineDay Network</title>
+<style>
+  :root {
+    --celeste: #1E90FF;
+    --celeste-claro: #5FBFFF;
+    --celeste-oscuro: #0B5FA8;
+    --fondo: #0d1b2a;
+    --fondo-card: #14263b;
+    --texto: #eaf6ff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(180deg, var(--fondo) 0%, #0a1420 100%);
+    color: var(--texto);
+    line-height: 1.6;
+  }
+
+  header {
+    text-align: center;
+    padding: 50px 20px 30px;
+    background: radial-gradient(circle at top, rgba(30,144,255,0.25), transparent 70%);
+  }
+
+  header img.logo {
+    width: 150px;
+    filter: drop-shadow(0 0 20px rgba(30,144,255,0.6));
+  }
+
+  header h1 {
+    margin-top: 15px;
+    font-size: 2.4rem;
+    color: var(--celeste-claro);
+    text-shadow: 0 0 15px rgba(95,191,255,0.7);
+  }
+
+  header .badges {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .badge {
+    background: var(--celeste-oscuro);
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+  }
+
+  header img.banner {
+    width: 200px;
+    margin-top: 25px;
+    filter: drop-shadow(0 0 20px rgba(30,144,255,0.6));
+  }
+
+  nav {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  nav a {
+    color: var(--celeste-claro);
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+    transition: 0.2s;
+  }
+
+  nav a:hover { border-bottom: 2px solid var(--celeste-claro); }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 20px 80px;
+  }
+
+  section {
+    margin-bottom: 50px;
+    scroll-margin-top: 20px;
+  }
+
+  section h2 {
+    color: var(--celeste-claro);
+    font-size: 1.6rem;
+    border-left: 5px solid var(--celeste);
+    padding-left: 12px;
+    margin-bottom: 20px;
+  }
+
+  section h3 {
+    color: var(--celeste);
+    margin: 25px 0 10px;
+    font-size: 1.2rem;
+  }
+
+  .card {
+    background: var(--fondo-card);
+    border: 1px solid rgba(95,191,255,0.2);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  ol, ul {
+    padding-left: 22px;
+    margin-bottom: 10px;
+  }
+
+  li { margin-bottom: 8px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+  }
+
+  th, td {
+    border: 1px solid rgba(95,191,255,0.25);
+    padding: 10px;
+    text-align: left;
+  }
+
+  th {
+    background: var(--celeste-oscuro);
+    color: white;
+  }
+
+  tr:nth-child(even) { background: rgba(95,191,255,0.05); }
+
+  .warning {
+    background: rgba(255,193,7,0.1);
+    border-left: 4px solid #ffc107;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-size: 0.9rem;
+  }
+
+  code {
+    background: rgba(95,191,255,0.15);
+    color: var(--celeste-claro);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+  }
+
+  pre {
+    background: #0a1420;
+    border: 1px solid rgba(95,191,255,0.2);
+    border-radius: 8px;
+    padding: 15px;
+    overflow-x: auto;
+    font-size: 0.85rem;
+    color: var(--celeste-claro);
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: rgba(234,246,255,0.5);
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(95,191,255,0.15);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="images/mineday_logo.png" alt="MineDay Network">
+  <h1>Guía | MineDay Network</h1>
+  <div class="badges">
+    <span class="badge">Equipo: Staff Team</span>
+    <span class="badge">Servidor: MineDay Network</span>
+    <span class="badge">Versión: 1.0</span>
+  </div>
+  <img class="banner" src="images/staff_team_banner.png" alt="Staff Team">
+</header>
+
+<nav>
+  <a href="#conducta">Reglas de Conducta</a>
+  <a href="#rangos">Rangos y Comandos</a>
+  <a href="#sanciones">Sanciones</a>
+  <a href="#documentacion">Documentación</a>
+</nav>
+
+<main>
+
+  <section>
+    <div class="card">
+      <p>Esta es nuestra guía oficial del <strong>Staff Team</strong> de MineDay Network. Aquí encontrarás todo lo necesario para desempeñarte correctamente dentro del equipo: reglas de conducta, comandos disponibles según tu rango, protocolos de sanción y cómo documentar cada caso.</p>
+      <p style="margin-top:10px;">Leer y cumplir esta guía es <strong>obligatorio</strong> para todos los integrantes del staff, sin excepción de rango.</p>
+    </div>
+  </section>
+
+  <section id="conducta">
+    <h2>📋 Reglas de Conducta</h2>
+    <div class="card">
+      <ol>
+        <li><strong>Respeto ante todo.</strong> Ningún miembro del staff puede insultar, discriminar o faltar el respeto a un jugador, sin importar la situación.</li>
+        <li><strong>Neutralidad.</strong> Las decisiones deben tomarse en base a las reglas, nunca por amistad, favoritismo o rencor personal.</li>
+        <li><strong>Uso correcto de permisos.</strong> Los comandos de staff son exclusivamente para moderar. Está prohibido usarlos para beneficio propio (ítems, teletransportes, ventajas en partidas, etc.).</li>
+        <li><strong>Vanish para moderar, no para espiar sin motivo.</strong> Se permite para supervisión, no para invadir la privacidad de conversaciones privadas sin una denuncia previa.</li>
+        <li><strong>No abusar de sanciones.</strong> Toda sanción debe ser proporcional a la falta cometida, siguiendo el protocolo oficial.</li>
+        <li><strong>Confidencialidad.</strong> No se puede compartir información interna del staff (chats internos, decisiones, sanciones en proceso) con jugadores.</li>
+        <li><strong>Actividad mínima.</strong> Cada rango debe cumplir con la actividad semanal establecida por la administración. La inactividad prolongada sin aviso puede derivar en la baja del staff.</li>
+        <li><strong>Cadena de mando.</strong> Todo Helper/Mod debe respetar las decisiones de un rango superior. Si no está de acuerdo, debe discutirlo en privado con un Admin, nunca frente a los jugadores.</li>
+        <li><strong>No prometer lo que no se puede cumplir.</strong> No ofrecer recompensas, ascensos o beneficios que no estén autorizados.</li>
+        <li><strong>Reportar bugs y exploits.</strong> Si un miembro del staff detecta un bug o exploit, debe reportarlo de inmediato al equipo de desarrollo y no aprovecharlo.</li>
+      </ol>
+      <div class="warning">⚠️ El incumplimiento de estas reglas puede derivar en amonestación, descenso de rango o expulsión del staff.</div>
+    </div>
+  </section>
+
+  <section id="rangos">
+    <h2>🛡️ Rangos y Comandos</h2>
+    <p style="margin-bottom:15px;">Cada rango incluye los comandos del rango anterior más los nuevos que se detallan.</p>
+
+    <h3>🔹 T-Helper (Trial Helper)</h3>
+    <div class="card">
+      <p style="margin-bottom:10px;">Rango de prueba, enfocado en soporte básico a jugadores.</p>
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/report</code></td><td>Ver y gestionar reportes de jugadores</td></tr>
+        <tr><td><code>/msg</code> <code>/r</code></td><td>Mensajería privada</td></tr>
+        <tr><td><code>/helpop</code></td><td>Responder solicitudes de ayuda</td></tr>
+        <tr><td><code>/kick &lt;jugador&gt; &lt;motivo&gt;</code></td><td>Expulsar del servidor</td></tr>
+      </table>
+    </div>
+
+    <h3>🔹 Helper</h3>
+    <div class="card">
+      <p style="margin-bottom:10px;">Confirmado tras el periodo de prueba.</p>
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/mute &lt;jugador&gt; &lt;tiempo&gt; &lt;motivo&gt;</code></td><td>Mutear en el chat</td></tr>
+        <tr><td><code>/unmute &lt;jugador&gt;</code></td><td>Quitar mute</td></tr>
+        <tr><td><code>/warn &lt;jugador&gt; &lt;motivo&gt;</code></td><td>Advertir a un jugador</td></tr>
+        <tr><td><code>/vanish</code></td><td>Invisibilidad para supervisar</td></tr>
+      </table>
+    </div>
+
+    <h3>🔹 Jr.Mod (Junior Moderador)</h3>
+    <div class="card">
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/tempban &lt;jugador&gt; &lt;tiempo&gt; &lt;motivo&gt;</code></td><td>Ban temporal</td></tr>
+        <tr><td><code>/freeze &lt;jugador&gt;</code></td><td>Congelar a un jugador (sospecha de hack/exploit)</td></tr>
+        <tr><td><code>/invsee &lt;jugador&gt;</code></td><td>Ver inventario de un jugador</td></tr>
+        <tr><td><code>/staffchat</code> <code>/sc</code></td><td>Chat exclusivo de staff</td></tr>
+      </table>
+    </div>
+
+    <h3>🔹 Mod (Moderador)</h3>
+    <div class="card">
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/ban &lt;jugador&gt; &lt;motivo&gt;</code></td><td>Ban permanente (con aprobación según protocolo)</td></tr>
+        <tr><td><code>/unban &lt;jugador&gt;</code></td><td>Desbanear</td></tr>
+        <tr><td><code>/clearchat</code></td><td>Limpiar el chat global</td></tr>
+        <tr><td><code>/spectate &lt;jugador&gt;</code></td><td>Modo espectador sobre un jugador</td></tr>
+      </table>
+    </div>
+
+    <h3>🔹 Sr.Mod (Senior Moderador)</h3>
+    <div class="card">
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/ipban &lt;jugador&gt;</code></td><td>Ban por IP (casos graves/reincidencia)</td></tr>
+        <tr><td><code>/history &lt;jugador&gt;</code></td><td>Ver historial de sanciones</td></tr>
+        <tr><td><code>/mutechat</code></td><td>Poner el chat global en modo lento o solo-staff</td></tr>
+        <tr><td><code>/broadcast &lt;mensaje&gt;</code></td><td>Anuncio global del servidor</td></tr>
+      </table>
+    </div>
+
+    <h3>🔸 Jr.Admin (Junior Administrador)</h3>
+    <div class="card">
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/rollback &lt;jugador&gt; &lt;tiempo&gt;</code></td><td>Revertir acciones (griefs, robos)</td></tr>
+        <tr><td><code>/whitelist</code></td><td>Gestionar whitelist del servidor</td></tr>
+        <tr><td><code>/kickall</code></td><td>Expulsar a todos los jugadores (mantenimiento)</td></tr>
+        <tr><td><code>/staffmode</code></td><td>Modo staff completo (vuelo, invisibilidad, etc.)</td></tr>
+      </table>
+    </div>
+
+    <h3>🔸 Admin (Administrador)</h3>
+    <div class="card">
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/op</code> <code>/deop</code></td><td>Otorgar o quitar operador</td></tr>
+        <tr><td><code>/plugin</code></td><td>Gestión básica de plugins</td></tr>
+        <tr><td><code>/economy</code></td><td>Gestión de economía del servidor</td></tr>
+        <tr><td><code>/permissions</code></td><td>Gestión de permisos de rangos</td></tr>
+      </table>
+    </div>
+
+    <h3>🔸 Sr.Admin (Senior Administrador)</h3>
+    <div class="card">
+      <table>
+        <tr><th>Comando</th><th>Función</th></tr>
+        <tr><td><code>/reload</code></td><td>Recargar configuraciones del servidor</td></tr>
+        <tr><td><code>/stop</code> <code>/restart</code></td><td>Detener o reiniciar el servidor</td></tr>
+        <tr><td><code>/ban</code> (definitivo, sin aprobación previa)</td><td>Sanciones máximas sin necesidad de consulta</td></tr>
+        <tr><td>Gestión total del staff</td><td>Ascensos, descensos y expulsiones del equipo</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="sanciones">
+    <h2>⚖️ Protocolo de Sanciones</h2>
+    <div class="card">
+      <p style="margin-bottom:15px;">Las sanciones deben aplicarse siguiendo esta tabla. Un mismo jugador reincidente sube automáticamente al siguiente nivel de sanción.</p>
+
+      <h3>Chat (Toxicidad, Spam, Publicidad)</h3>
+      <table>
+        <tr><th>Falta</th><th>1ra vez</th><th>2da vez</th><th>3ra vez</th><th>4ta vez</th></tr>
+        <tr><td>Spam</td><td>Warn</td><td>Mute 30m</td><td>Mute 2h</td><td>Mute 1d</td></tr>
+        <tr><td>Insultos leves</td><td>Warn</td><td>Mute 1h</td><td>Mute 6h</td><td>Mute 3d</td></tr>
+        <tr><td>Insultos graves / Discriminación</td><td>Mute 6h</td><td>Mute 3d</td><td>Ban 7d</td><td>Ban permanente</td></tr>
+        <tr><td>Publicidad de otros servidores</td><td>Mute 1d</td><td>Ban 3d</td><td>Ban permanente</td><td>—</td></tr>
+      </table>
+
+      <h3>Trampas y Exploits</h3>
+      <table>
+        <tr><th>Falta</th><th>1ra vez</th><th>2da vez</th><th>3ra vez</th></tr>
+        <tr><td>Hacks (Killaura, Speed, X-ray, etc.)</td><td>Ban 15d</td><td>Ban 30d</td><td>Ban permanente</td></tr>
+        <tr><td>Uso de bugs/exploits</td><td>Ban 7d</td><td>Ban 30d</td><td>Ban permanente</td></tr>
+        <tr><td>Multicuentas para evadir sanción</td><td>Ban permanente (todas las cuentas)</td><td>—</td><td>—</td></tr>
+      </table>
+
+      <h3>Otros</h3>
+      <table>
+        <tr><th>Falta</th><th>Sanción</th></tr>
+        <tr><td>Grief / Robo</td><td>Rollback + Ban 3-7 días según gravedad</td></tr>
+        <tr><td>Suplantación de identidad (staff/streamer)</td><td>Ban 7 días</td></tr>
+        <tr><td>Amenazas o acoso</td><td>Ban permanente</td></tr>
+      </table>
+
+      <div class="warning">📌 Toda sanción de <strong>Ban permanente</strong> debe ser revisada y confirmada por un rango <strong>Admin o superior</strong> antes de ejecutarse, salvo casos evidentes (hacks confirmados, amenazas graves).</div>
+    </div>
+  </section>
+
+  <section id="documentacion">
+    <h2>🗂️ Documentación</h2>
+    <div class="card">
+      <p style="margin-bottom:15px;">Todo caso sancionado debe quedar registrado en el canal correspondiente de Discord (<code>#staff-logs</code> o similar) con el siguiente formato:</p>
+      <pre>Jugador sancionado: [Nick]
+Sanción aplicada: [Warn / Mute / Ban / Kick / etc.]
+Duración: [Tiempo o Permanente]
+Motivo: [Detalle de la falta]
+Pruebas: [Capturas, clips o comandos de reporte]
+Staff responsable: [Tu nombre/rango]
+Fecha: [DD/MM/AAAA]</pre>
+
+      <h3>Reglas de documentación</h3>
+      <ul>
+        <li>Ninguna sanción se considera válida sin su respectiva prueba (captura o clip).</li>
+        <li>Los casos de ban permanente deben incluir además el visto bueno de un Admin.</li>
+        <li>El historial de cada jugador se puede consultar con <code>/history &lt;jugador&gt;</code>.</li>
+        <li>Si el jugador apela, la apelación se resuelve revisando la documentación original del caso.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  MineDay Network — Guía interna del Staff Team
+</footer>
+
+</body>
+  </html>
